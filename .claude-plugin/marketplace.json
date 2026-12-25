@@ -1,0 +1,12 @@
+{
+  "name": "jobshifu",
+  "owner": { "name": "JobShifu", "email": "support@jobshifu.com" },
+  "metadata": { "description": "Job search and resume skills from JobShifu." },
+  "plugins": [
+    {
+      "name": "job-search-and-resume",
+      "source": "./",
+      "description": "Find jobs that fit your resume, check whether a posting is still open, and tailor your resume without inventing anything."
+    }
+  ]
+}
