@@ -55,7 +55,7 @@ Claude can still make mistakes. Read the "What changed" list before you send a r
 
 ## Your data
 
-Your resume stays in your Claude chat, under your Claude plan's terms. When Claude searches or checks a posting, it calls JobShifu at `mcp.jobshifu.com`. JobShifu receives the search words, place and filters, or the posting link, not your resume. It keeps usage counts that don't identify you. If you connect an account, our [privacy policy](https://jobshifu.com/privacy) explains what is stored and how to delete it.
+Your resume stays in your Claude chat, under your Claude plan's terms. When Claude searches or checks a posting, it calls JobShifu at `mcp.jobshifu.com`. JobShifu receives the search words, place and filters, or the posting link, not your resume. Without an account, it keeps the search words for up to 180 days, with nothing that says who searched, plus usage counts. If you connect an account, our [privacy policy](https://jobshifu.com/privacy) explains what is stored and how to delete it.
 
 ## Who makes this
 
