@@ -2,7 +2,7 @@
   "mcpServers": {
     "jobshifu": {
       "type": "http",
-      "url": "https://mcp.jobshifu.com/public"
+      "url": "https://mcp.jobshifu.com/mcp"
     }
   }
 }

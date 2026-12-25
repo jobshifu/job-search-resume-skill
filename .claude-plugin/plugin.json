@@ -1,7 +1,7 @@
 {
   "name": "job-search-and-resume",
   "displayName": "Job Search and Resume by JobShifu",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Find jobs that fit your resume, check whether a posting is still open, and tailor your resume without inventing anything.",
   "author": {
     "name": "JobShifu",

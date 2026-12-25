@@ -36,13 +36,19 @@ Skills work on every Claude plan, including Free. They need **Code execution and
 /plugin install job-search-and-resume@jobshifu
 ```
 
-This also adds job search, with no sign-in.
+To turn on job search, type `/mcp`, choose **jobshifu** and sign in with a free JobShifu account.
+
+To search without an account, add the no-sign-in address instead:
+
+```
+claude mcp add --transport http jobshifu-public https://mcp.jobshifu.com/public
+```
 
 ## Where the jobs come from
 
 Job search runs on [JobShifu](https://jobshifu.com/?utm_source=github&utm_medium=skill&utm_campaign=job-search-skill), which reads jobs from employers' own career sites. It covers the United States, Canada, the United Kingdom, Ireland, Australia, New Zealand and India, plus remote roles.
 
-Without an account you get the first page of each search and full postings. If you connect a free account, Claude can also list your saved jobs and set up job alerts, and show how well each job fits you if you turn that on.
+With a free account, Claude can search, open postings, list your saved jobs and set up job alerts, and show how well each job fits you if you turn that on. Without an account you get the first page of each search and full postings.
 
 The resume part works without JobShifu.
 
@@ -55,7 +61,9 @@ Claude can still make mistakes. Read the "What changed" list before you send a r
 
 ## Your data
 
-Your resume stays in your Claude chat, under your Claude plan's terms. When Claude searches or checks a posting, it calls JobShifu at `mcp.jobshifu.com`. JobShifu receives the search words, place and filters, or the posting link, not your resume. Without an account, it keeps the search words for up to 180 days, with nothing that says who searched, plus usage counts. If you connect an account, our [privacy policy](https://jobshifu.com/privacy) explains what is stored and how to delete it.
+Your resume stays in your Claude chat, under your Claude plan's terms. When Claude searches or checks a posting, it calls JobShifu at `mcp.jobshifu.com`. JobShifu receives the search words, place and filters, or the posting link, not your resume. It keeps a log of search words, places and filters for up to 180 days, with nothing that says who searched, plus usage counts.
+
+When you sign in, Claude can read your saved jobs, and JobShifu keeps a daily record in your account of how many searches you made and the last one you typed. You can disconnect Claude or delete your data in JobShifu's Settings. The [privacy policy](https://jobshifu.com/privacy) has the details.
 
 ## Who makes this
 
