@@ -1,10 +1,21 @@
 {
   "name": "job-search-and-resume",
-  "version": "1.0.0",
+  "displayName": "Job Search and Resume by JobShifu",
+  "version": "1.0.1",
   "description": "Find jobs that fit your resume, check whether a posting is still open, and tailor your resume without inventing anything.",
-  "author": { "name": "JobShifu", "url": "https://jobshifu.com" },
+  "author": {
+    "name": "JobShifu",
+    "url": "https://jobshifu.com"
+  },
   "homepage": "https://github.com/jobshifu/job-search-resume-skill",
+  "privacyPolicyUrl": "https://jobshifu.com/privacy",
   "repository": "https://github.com/jobshifu/job-search-resume-skill",
   "license": "MIT",
-  "keywords": ["job search", "resume", "cv", "cover letter", "jobs"]
+  "keywords": [
+    "job search",
+    "resume",
+    "cv",
+    "cover letter",
+    "jobs"
+  ]
 }
